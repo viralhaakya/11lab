@@ -1,0 +1,6 @@
+{
+  "name": "Vaani Studio",
+  "description": "Expressive Hindi and English voice-over studio with emotional speech synthesis, audio-sample voice cloning, and high-quality WAV/MP3 export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
